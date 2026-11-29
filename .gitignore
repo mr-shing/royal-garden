@@ -5,6 +5,9 @@ node_modules/
 dist/
 dist-ssr/
 
+# Origin-only TLS material generated on the server
+certs/
+
 # Logs
 logs
 *.log
