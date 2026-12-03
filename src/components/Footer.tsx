@@ -99,7 +99,7 @@ export function Footer() {
         <div className="mt-14 flex flex-col gap-3 border-t border-ivory/10 py-7 text-[0.72rem] text-ivory/55 sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} رویال گاردن — تمامی حقوق محفوظ است.</p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            <span>تصاویر سایت جنبه نمایشی دارند.</span>
+            <span>عکس‌های سالن‌ها و باغ واقعی‌اند؛ تصاویر بخش مراسم نمایشی است.</span>
             <a href="#home" className="transition-colors hover:text-gold-soft">
               بازگشت به بالا ↑
             </a>

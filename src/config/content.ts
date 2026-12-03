@@ -83,7 +83,7 @@ export const halls: HallItem[] = [
     description:
       "فضایی باشکوه برای مراسم‌هایی که به چیدمانی دقیق و جزئیاتی هماهنگ نیاز دارند؛ آماده پذیرایی از مهمانان شما.",
     image: "/images/hall-1.jpg",
-    alt: "نمای داخلی سالن اول با میزهای چیده‌شده و نورپردازی گرم",
+    alt: "نمای داخلی سالن اول با میزهای چیده‌شده، صندلی‌های کلاسیک و چلچراغ‌ها",
   },
   {
     label: "سالن ۰۲",
@@ -91,64 +91,52 @@ export const halls: HallItem[] = [
     description:
       "سالنی مستقل و آرام برای میزبانی جداگانه؛ این دو سالن امکان برگزاری هم‌زمان دو مراسم مستقل را فراهم می‌کنند.",
     image: "/images/hall-2.jpg",
-    alt: "نمای داخلی سالن دوم با میزهای گرد و پرده‌های کرم",
+    alt: "نمای داخلی سالن دوم با میزهای گرد، پرده‌های سفید و چلچراغ‌ها",
   },
 ];
 
 export const galleryItems: GalleryItem[] = [
   {
-    src: "/images/gallery-night.jpg",
-    alt: "مسیر سنگ‌فرش باغ در شب، با نور فانوس‌ها و چراغ‌های رشته‌ای",
-    width: 880,
-    height: 1184,
-  },
-  {
-    src: "/images/event-wedding.jpg",
-    alt: "میز پذیرایی عروسی با گل‌های کرم و جزئیات طلایی",
-    width: 1248,
-    height: 832,
-  },
-  {
     src: "/images/hall-1.jpg",
-    alt: "نمای داخلی سالن با میزهای چیده‌شده و نورپردازی گرم",
-    width: 1184,
-    height: 880,
+    alt: "نمای سالن اول با میزهای چیده‌شده، صندلی‌های کلاسیک و پرده‌های سقفی",
+    width: 1600,
+    height: 1067,
   },
   {
-    src: "/images/gallery-table.jpg",
-    alt: "چیدمان میز با رومیزی کتان، ظرف طلایی و گل‌های سفید",
-    width: 880,
-    height: 1184,
+    src: "/images/garden-tree.jpg",
+    alt: "درخت پاییزی باغ با برگ‌های طلایی و فانوس‌های اطراف",
+    width: 1200,
+    height: 1500,
   },
   {
     src: "/images/gallery-ceremony.jpg",
-    alt: "مسیر مراسم در باغ با صندلی‌های طلایی و گل‌آرایی",
-    width: 880,
-    height: 1184,
+    alt: "چیدمان سفره عقد با قوس گل، دو صندلی و شمع‌های روشن",
+    width: 1200,
+    height: 1500,
   },
   {
-    src: "/images/event-engagement.jpg",
-    alt: "قوس گل‌آرایی مراسم نامزدی در باغ",
-    width: 1248,
-    height: 832,
+    src: "/images/gallery-table.jpg",
+    alt: "میز چیده‌شده با ظروف سبز، میوه و پذیرایی در سالن",
+    width: 1600,
+    height: 1067,
+  },
+  {
+    src: "/images/gallery-candles.jpg",
+    alt: "شمع‌های استوانه‌ای روشن کنار گل‌آرایی سفید روی میز",
+    width: 1200,
+    height: 1500,
   },
   {
     src: "/images/hall-2.jpg",
-    alt: "فضای داخلی سالن دوم با میزهای گرد و نور گرم",
-    width: 1184,
-    height: 880,
+    alt: "نمای سالن دوم با میزهای گرد، صندلی‌های کلاسیک و لامپ‌های سقفی",
+    width: 1600,
+    height: 1067,
   },
   {
-    src: "/images/event-birthday.jpg",
-    alt: "میز جشن تولد با کیک و گل‌آرایی ملایم",
-    width: 1248,
-    height: 832,
-  },
-  {
-    src: "/images/event-corporate.jpg",
-    alt: "تراس باغ آماده پذیرایی از یک رویداد رسمی",
-    width: 1248,
-    height: 832,
+    src: "/images/garden-courtyard.jpg",
+    alt: "محوطه باغ در غروب با سازه سنگی و برگ‌های پاییزی",
+    width: 1200,
+    height: 1500,
   },
 ];
 

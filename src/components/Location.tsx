@@ -75,12 +75,12 @@ export function Location() {
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a
-                  href={site.mapsUrl}
+                  href={site.mapLinks.google}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-navy flex-1"
                 >
-                  مسیریابی
+                  مسیریابی با گوگل مپ
                 </a>
                 <a
                   href={hasPhone ? contactHref : site.instagram}
@@ -89,6 +89,25 @@ export function Location() {
                 >
                   {hasPhone ? "تماس با ما" : "پیام در اینستاگرام"}
                 </a>
+              </div>
+
+              <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.72rem] text-muted">
+                <span>مسیریابی با:</span>
+                {[
+                  { label: "نشان", href: site.mapLinks.neshan },
+                  { label: "بلد", href: site.mapLinks.balad },
+                  { label: "ویز", href: site.mapLinks.waze },
+                ].map((map) => (
+                  <a
+                    key={map.label}
+                    href={map.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="border-b border-gold/40 pb-0.5 text-gold-ink transition-colors hover:border-gold-ink"
+                  >
+                    {map.label}
+                  </a>
+                ))}
               </div>
             </div>
           </Reveal>

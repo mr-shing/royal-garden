@@ -14,7 +14,7 @@ export function About() {
             />
             <img
               src="/images/about.jpg"
-              alt="مسیر باغ رویال گاردن با گل‌آرایی کرم و سبزینگی در نور عصر"
+              alt="مسیر ورودی رویال گاردن با درخت‌های گل و سنگ‌فرش در نور عصر"
               width={880}
               height={1184}
               loading="lazy"

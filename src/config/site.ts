@@ -35,9 +35,25 @@ type SiteConfig = {
   };
   mapsUrl: string;
   mapEmbedUrl: string;
+  /** لینک مسیریابی در نقشه‌های گوگل، نشان، بلد و ویز (از روی همان مختصات ساخته می‌شود) */
+  mapLinks: {
+    google: string;
+    neshan: string;
+    balad: string;
+    waze: string;
+  };
   nav: NavItem[];
   reservationHref: string;
 };
+
+// مختصات تنها یک‌بار تعریف می‌شود؛ همه لینک‌های نقشه از همین مقدار ساخته می‌شوند.
+const coordinates = {
+  lat: 30.244732,
+  lng: 57.157304,
+  display: "۳۰٫۲۴۴۷۳۲، ۵۷٫۱۵۷۳۰۴",
+};
+
+const latLng = `${coordinates.lat},${coordinates.lng}`;
 
 export const site: SiteConfig = {
   name: "رویال گاردن",
@@ -65,15 +81,16 @@ export const site: SiteConfig = {
     country: "ایران",
   },
 
-  coordinates: {
-    lat: 30.244732,
-    lng: 57.157304,
-    display: "۳۰٫۲۴۴۷۳۲، ۵۷٫۱۵۷۳۰۴",
-  },
+  coordinates,
 
-  mapsUrl: "https://www.google.com/maps?q=30.244732,57.157304",
-  mapEmbedUrl:
-    "https://www.google.com/maps?q=30.244732,57.157304&hl=fa&z=14&output=embed",
+  mapsUrl: `https://www.google.com/maps/search/?api=1&query=${latLng}`,
+  mapEmbedUrl: `https://www.google.com/maps?q=${latLng}&hl=fa&z=14&output=embed`,
+  mapLinks: {
+    google: `https://www.google.com/maps/search/?api=1&query=${latLng}`,
+    neshan: `https://nshn.ir/?lat=${coordinates.lat}&lng=${coordinates.lng}`,
+    balad: `https://balad.ir/location?latitude=${coordinates.lat}&longitude=${coordinates.lng}`,
+    waze: `https://waze.com/ul?ll=${latLng}&navigate=yes`,
+  },
 
   nav: [
     { label: "خانه", href: "#home" },
