@@ -19,10 +19,10 @@ export function Footer() {
           <div className="lg:col-span-5">
             <div>
               <Logo onDark className="h-20 w-auto sm:h-24" />
-              <p className="mt-3 text-[0.7rem] text-ivory/50">باغ و تالار رویال گاردن</p>
+              <p className="mt-3 text-[0.7rem] text-ivory/50">باغ رویال گاردن</p>
             </div>
             <p className="mt-6 max-w-sm text-[0.85rem] leading-8 text-ivory/55">
-              باغ و تالار رویال گاردن؛ میزبان مراسم عروسی، نامزدی، تولد، مهمانی‌های
+              باغ رویال گاردن؛ میزبان مراسم عروسی، نامزدی، تولد، مهمانی‌های
               خانوادگی و رویدادهای رسمی در کرمان. دو سالن مجزا، فضایی آرام و میزبانی‌ای
               که به یاد می‌ماند.
             </p>

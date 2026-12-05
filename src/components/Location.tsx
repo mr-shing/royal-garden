@@ -115,7 +115,7 @@ export function Location() {
           <Reveal delay={120} className="lg:col-span-7">
             <div className="relative min-h-[20rem] overflow-hidden border border-gold/25 sm:min-h-[24rem] lg:min-h-full">
               <iframe
-                title="نقشه موقعیت باغ و تالار رویال گاردن در کرمان"
+                title="نقشه موقعیت باغ رویال گاردن در کرمان"
                 src={site.mapEmbedUrl}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

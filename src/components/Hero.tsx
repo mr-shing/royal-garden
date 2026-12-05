@@ -27,7 +27,7 @@ export function Hero() {
       <div className="shell relative w-full pb-8 pt-28 sm:pb-16 sm:pt-32 lg:pb-20 lg:pt-40">
         <div className="max-w-3xl [text-shadow:0_1px_18px_rgba(11,26,49,0.5)]">
           <p className="hero-rise eyebrow text-gold-soft" style={{ animationDelay: "120ms" }}>
-            باغ و تالار مراسم · کرمان
+            باغ برگزاری مراسم · کرمان
           </p>
 
           <h1

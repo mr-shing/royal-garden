@@ -25,7 +25,7 @@ export function About() {
               <p className="font-display text-[0.65rem] tracking-[0.28em] text-gold-soft">
                 KERMAN · IRAN
               </p>
-              <p className="mt-2 text-[0.78rem] text-ivory/85">باغ و تالار رویال گاردن</p>
+              <p className="mt-2 text-[0.78rem] text-ivory/85">باغ رویال گاردن</p>
             </div>
           </div>
         </Reveal>

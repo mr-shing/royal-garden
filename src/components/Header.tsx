@@ -66,7 +66,7 @@ export function Header() {
                 scrolled ? "border-navy/15 text-muted" : "border-ivory/20 text-ivory/65"
               }`}
             >
-              باغ و تالار رویال گاردن
+              باغ رویال گاردن
             </span>
           </a>
 
