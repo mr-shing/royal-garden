@@ -1,5 +1,6 @@
 import { About } from "./components/About";
 import { Events } from "./components/Events";
+import { Faq } from "./components/Faq";
 import { Footer } from "./components/Footer";
 import { Gallery } from "./components/Gallery";
 import { Halls } from "./components/Halls";
@@ -27,6 +28,7 @@ export default function App() {
         <Gallery />
         <WhyUs />
         <Reservation />
+        <Faq />
         <Location />
       </main>
 

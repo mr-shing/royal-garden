@@ -27,25 +27,23 @@ export function Hero() {
       <div className="shell relative w-full pb-8 pt-28 sm:pb-16 sm:pt-32 lg:pb-20 lg:pt-40">
         <div className="max-w-3xl [text-shadow:0_1px_18px_rgba(11,26,49,0.5)]">
           <p className="hero-rise eyebrow text-gold-soft" style={{ animationDelay: "120ms" }}>
-            باغ برگزاری مراسم · کرمان
+باغ تالار · جاده قدیم ماهان، کرمان
           </p>
 
           <h1
             className="hero-rise mt-4 text-[1.75rem] leading-[1.55] text-ivory sm:mt-6 sm:text-[2.9rem] sm:leading-[1.5] lg:text-[3.7rem] lg:leading-[1.45]"
             style={{ animationDelay: "240ms" }}
           >
-            لحظه‌های خاص شما،
-            <span className="block">
-              در فضایی <span className="text-gold-soft">به‌یادماندنی</span>
-            </span>
+            باغ تالار <span className="text-gold-soft">رویال گاردن</span>
+            <span className="block">برگزاری مراسم در کرمان</span>
           </h1>
 
           <p
             className="hero-rise mt-4 max-w-xl text-[0.85rem] leading-7 text-ivory/75 sm:mt-6 sm:text-[0.95rem] sm:leading-9"
             style={{ animationDelay: "360ms" }}
           >
-            رویال گاردن؛ میزبان شایسته لحظه‌های مهم زندگی شما، از جشن‌های باشکوه تا
-            مراسم‌های خانوادگی و رسمی.
+            لحظه‌های خاص شما، در فضایی به‌یادماندنی. رویال گاردن با دو سالن مجزا و
+            محوطه باغ، میزبان عروسی، عقد و نامزدی، تولد و مراسم‌های خانوادگی و رسمی است.
           </p>
 
           <div

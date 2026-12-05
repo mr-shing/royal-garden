@@ -98,6 +98,7 @@ export const site: SiteConfig = {
     { label: "سالن‌ها", href: "#halls" },
     { label: "مراسم‌ها", href: "#events" },
     { label: "گالری تصاویر", href: "#gallery" },
+    { label: "پرسش‌های متداول", href: "#faq" },
     { label: "تماس با ما", href: "#contact" },
   ],
 
