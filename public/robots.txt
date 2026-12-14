@@ -1,4 +1,16 @@
+# royal-garden.ir — باغ تالار رویال گاردن، کرمان
 User-agent: *
+Allow: /
+
+# Keep the hashed build files and the images crawlable: Google renders the
+# page with them, and image search is a real source of visits for a venue.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 Sitemap: https://royal-garden.ir/sitemap.xml

@@ -1,9 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://royal-garden.ir/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://royal-garden.ir/images/hero.jpg</image:loc>
+      <image:title>باغ تالار رویال گاردن در کرمان</image:title>
+      <image:caption>محوطه باغ رویال گاردن، جاده قدیم ماهان کرمان</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://royal-garden.ir/images/hall-1.jpg</image:loc>
+      <image:title>سالن رویال گاردن کرمان</image:title>
+      <image:caption>سالن سرپوشیده رویال گاردن برای برگزاری مراسم</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://royal-garden.ir/images/hall-2.jpg</image:loc>
+      <image:title>سالن دوم باغ تالار رویال گاردن</image:title>
+      <image:caption>سالن دوم مجموعه رویال گاردن کرمان</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://royal-garden.ir/images/garden-tree.jpg</image:loc>
+      <image:title>باغ رویال گاردن کرمان</image:title>
+      <image:caption>محوطه باغ و درختان رویال گاردن در کرمان</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://royal-garden.ir/images/garden-courtyard.jpg</image:loc>
+      <image:title>محوطه باغ تالار کرمان</image:title>
+      <image:caption>محوطه و حیاط باغ رویال گاردن، جاده قدیم ماهان</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://royal-garden.ir/images/gallery-ceremony.jpg</image:loc>
+      <image:title>مراسم عروسی در باغ تالار کرمان</image:title>
+      <image:caption>مراسم عروسی در رویال گاردن کرمان</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://royal-garden.ir/images/gallery-table.jpg</image:loc>
+      <image:title>چیدمان میز مراسم در رویال گاردن</image:title>
+      <image:caption>چیدمان میز مهمانان در رویال گاردن کرمان</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://royal-garden.ir/images/gallery-candles.jpg</image:loc>
+      <image:title>دکوراسیون رویال گاردن کرمان</image:title>
+      <image:caption>دکوراسیون و شمع‌های مراسم در رویال گاردن</image:caption>
+    </image:image>
   </url>
 </urlset>
